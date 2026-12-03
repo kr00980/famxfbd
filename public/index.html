@@ -157,7 +157,23 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(40px + var(--safe-b)
 .toast{position:fixed;left:50%;bottom:calc(24px + var(--safe-b));transform:translate(-50%,24px);opacity:0;padding:12px 18px;border-radius:13px;background:#182041;border:1px solid var(--line2);font-size:14px;transition:.3s;z-index:60;pointer-events:none;max-width:90vw;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+
+/* cookie notice */
+#ck{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:100;width:min(720px,calc(100% - 24px));display:none;align-items:center;gap:14px 20px;justify-content:space-between;background:var(--panel);border:1px solid var(--line2);border-radius:18px;padding:14px 16px 14px 20px;box-shadow:0 30px 70px -20px #000;font-size:14px;line-height:1.5}
+#ck.show{display:flex;animation:up .35s ease both}
+#ck p{color:#aab3d1}#ck a{color:#7cc7ff;text-decoration:underline}
+#ck button{flex:none;padding:12px 22px;border-radius:12px;font-weight:700;font-size:14.5px;background:var(--grad);color:#04101f;box-shadow:0 10px 28px -10px rgba(0,212,255,.7)}
+@media(max-width:560px){#ck{flex-direction:column;align-items:stretch;padding:16px}#ck button{width:100%;padding:14px}}
 </style>
+<!-- Google Tag Manager / Analytics -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHS2C9QV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
 </head>
 <body>
 <div class="bgfx"></div>
@@ -217,6 +233,8 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(40px + var(--safe-b)
     </div>
   </div>
 
+  <div class="wrap"><div class="ad-slot" data-ad-slot="REPLACE_SLOT_1"></div></div>
+
   <section id="features"><div class="wrap">
     <div class="eb">Why famxfb</div>
     <h2>Simple on the surface. Solid underneath.</h2>
@@ -224,7 +242,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(40px + var(--safe-b)
     <div class="grid3">
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M9 10v4l4-2z"/></svg></div><h4>HD when available</h4><p>We fetch the best quality Facebook offers for the reel, with an SD option for smaller files.</p></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div><h4>Fast on every device</h4><p>Works on phones, tablets and desktops. The download streams directly, with no extra apps.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Private</h4><p>No login, no history kept. The links you paste are not stored.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Private</h4><p>No login required. famxfb does not store the links you paste. See our Privacy page for details.</p></div>
     </div>
   </div></section>
 
@@ -250,15 +268,20 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(40px + var(--safe-b)
       <details><summary>Is this allowed?</summary><p>Save only videos you created or have the creator's permission to keep. Respect copyright and Facebook's terms, and don't re-upload other people's work as your own.</p></details>
     </div>
   </div></section>
+  <div class="wrap"><div class="ad-slot" data-ad-slot="REPLACE_SLOT_2"></div></div>
 </main>
 
 <footer>
   <div class="wrap fi">
     <a href="#" class="brand" style="font-size:19px"><svg viewBox="0 0 64 64" style="width:30px;height:30px"><rect width="64" height="64" rx="18" fill="url(#lg)"/><path d="M38 13h-6c-5 0-8 3-8 8v6h-5v7h5v17h8V34h6l1-7h-7v-5c0-1.500.7-2 2-2h4z" fill="#fff"/><path d="M44 40v10m0 0-4-4m4 4 4-4" stroke="#04101f" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="w1">famx</span><span class="w2">fb</span></span></a>
     <p>famxfb is an independent tool, not affiliated with or endorsed by Meta or Facebook. Download only content you own or have permission to save. All trademarks belong to their owners.</p>
-    <span>© <span id="yr"></span> famxfb</span>
+    <span><a href="mailto:famxcommunity@gmail.com?subject=Complaint%20Related%20to%20Famx%20Facebook%20Downloader" style="text-decoration:underline">Contact: famxcommunity@gmail.com</a> · <a href="/privacy.html" style="text-decoration:underline">Privacy &amp; Cookies</a> · <a href="#" data-cookie-settings style="text-decoration:underline">Cookie settings</a><br/>© <span id="yr"></span> famxfb</span>
   </div>
 </footer>
+<div id="ck" role="dialog" aria-label="Cookie notice">
+  <p>We use cookies to improve your experience and understand how famxfb is used. By clicking Accept you agree to this. <a href="/privacy.html">Privacy &amp; Cookies</a></p>
+  <button type="button" id="ckOk">Accept cookies</button>
+</div>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -326,7 +349,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(40px + var(--safe-b)
     finally{idle()}
   }
 
-  function show(d){
+  function show(d){window.famxTrack&&window.famxTrack("reel_lookup_success");
     title.textContent=d.title||"Facebook Reel";
     if(d.thumbnail){thumb.hidden=false;thumb.src=d.thumbnail;thumb.onerror=function(){thumb.hidden=true}}else thumb.hidden=true;
     var base=(d.title||"reel").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,40)||"reel";
@@ -345,6 +368,16 @@ footer{border-top:1px solid var(--line);padding:34px 0 calc(40px + var(--safe-b)
   });
   input.addEventListener("paste",function(){setTimeout(function(){if(FB.test(input.value.trim()))run()},80)});
   document.addEventListener("visibilitychange",function(){if(!document.hidden)ping()});
+})();
+</script>
+<script>
+(function(){
+  var K="famxfb_cookies_ok",box=document.getElementById("ck");
+  function got(){try{return localStorage.getItem(K)==="1"}catch(e){return false}}
+  function save(){try{localStorage.setItem(K,"1")}catch(e){}}
+  if(!got())box.classList.add("show");
+  document.getElementById("ckOk").onclick=function(){save();box.classList.remove("show")};
+  document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest("[data-cookie-settings]");if(t){e.preventDefault();box.classList.add("show")}});
 })();
 </script>
 </body>
